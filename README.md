@@ -91,6 +91,4 @@ O projeto utiliza as seguintes tecnologias:
 - `npm start`: Inicia o servidor
 - `npm test`: Executa os testes (quando implementados)
 
-## Licença
 
-[Sua Licença]
